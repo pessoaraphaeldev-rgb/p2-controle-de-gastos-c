@@ -146,3 +146,4 @@ O CLion utiliza o **CMake** para compilar o projeto. Para rodar por ele:
 ---
 
 <p align="center">FATEC Mogi Mirim — Arthur de Azevedo · ADS · 2º Semestre · Manhã</p>
+# p2-controle-de-gastos-c
